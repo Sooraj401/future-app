@@ -9,7 +9,7 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "CITYPULSE | Local Directory, Services & Tourism",
+  title: "FUTURE APP",
   description: "Explore local businesses, services, tourism destinations, and live updates.",
   manifest: "/manifest.json",
 };
