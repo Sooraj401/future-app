@@ -50,18 +50,18 @@ export function TopHeader() {
       }}
     >
       <div className="mx-auto flex h-14 max-w-6xl items-center justify-between px-4">
-        {/* Left: Brand & Locality */}
+        {/* Left: App Icon, Brand & Locality */}
         <div className="flex items-center gap-3">
-          <Link href="/" className="flex items-center gap-2">
-            <span
-              className="flex h-8 w-8 items-center justify-center rounded-lg text-sm font-bold text-white"
-              style={{ backgroundColor: "var(--accent-primary)" }}
-            >
-              FA
-            </span>
+          <Link href="/" className="flex items-center gap-2.5">
+            <img
+              src="/icons/app-icon.png"
+              alt="Cherupuzha App"
+              className="h-8 w-8 rounded-lg object-cover shadow-xs"
+              style={{ border: "1px solid var(--border-color)" }}
+            />
             <div className="leading-tight">
               <span className="block text-sm font-bold tracking-wide">
-                FUTUREAPP
+                FUTURE APP
               </span>
               <button
                 type="button"
