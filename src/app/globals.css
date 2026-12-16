@@ -1,26 +1,40 @@
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-primary: #f8fafc;       /* Soft cool light background */
+  --bg-card: #ffffff;          /* Pure white cards */
+  --bg-elevated: #f1f5f9;      /* Chips, inputs, secondary surfaces */
+  --text-primary: #0f172a;     /* Deep slate text */
+  --text-secondary: #475569;   /* Muted descriptions */
+  --border-color: #e2e8f0;     /* Subtle light borders */
+  --accent-primary: #059669;   /* Emerald green (CityPulse primary) */
+  --accent-soft: #d1fae5;      /* Soft emerald badge bg */
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.dark {
+  --bg-primary: #000000;       /* Pure Black background */
+  --bg-card: #0c0c0e;          /* Near-black elevated card surface */
+  --bg-elevated: #16161a;      /* Dark chips, search bars, nav surface */
+  --text-primary: #f8fafc;     /* Crisp white text */
+  --text-secondary: #94a3b8;   /* Readable muted gray */
+  --border-color: #1f1f24;     /* Clean dark hairline borders */
+  --accent-primary: #10b981;   /* Bright emerald for dark mode contrast */
+  --accent-soft: #064e3b;      /* Deep emerald badge bg */
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Mobile-like smooth scrollbar hiding for horizontal filter chips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
